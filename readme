@@ -28,3 +28,6 @@ PARA PASAR AL MAIN:
 !%pip install matplotlib
 !%pip install plotly
 !%pip install --upgradre nbformat
+
+lifo (pilas) - Es el ultimo en entrar y el primero en salir
+fifo (cola) - Es el primero en entrar y el primero en salir 
